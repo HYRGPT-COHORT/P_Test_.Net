@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="../ABCOnlineShoppingTest/ABCOnlineShoppingTest.csproj" />
+  <Project Path="ABCOnlineShopping.csproj" />
+</Solution>
